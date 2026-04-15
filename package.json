@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-clinic-bot",
+  "version": "1.0.0",
+  "description": "MVP bot de WhatsApp para clinicas con Google Calendar",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0"
+  }
+}
